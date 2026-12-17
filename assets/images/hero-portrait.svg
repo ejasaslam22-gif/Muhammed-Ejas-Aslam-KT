@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#26201A" />
+      <stop offset="45%" stop-color="#141418" />
+      <stop offset="100%" stop-color="#08080A" />
+    </radialGradient>
+    <radialGradient id="amberRim" cx="72%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#D99B4E" stop-opacity="0.42" />
+      <stop offset="50%" stop-color="#D99B4E" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#D99B4E" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coolRim" cx="25%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="#9999FF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#9999FF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="silhouetteGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1D1D23" />
+      <stop offset="55%" stop-color="#0D0D10" />
+      <stop offset="100%" stop-color="#070709" />
+    </linearGradient>
+    <linearGradient id="rimStroke" x1="0.8" y1="0.1" x2="0.2" y2="0.9">
+      <stop offset="0%" stop-color="#D99B4E" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#F4F4F0" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#9999FF" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="640" height="800" fill="url(#bgGlow)" />
+  <rect width="640" height="800" fill="url(#amberRim)" />
+  <rect width="640" height="800" fill="url(#coolRim)" />
+
+  <!-- Subtle Anamorphic Aperture Geometry -->
+  <circle cx="320" cy="330" r="245" stroke="rgba(255,255,255,0.06)" stroke-width="1" stroke-dasharray="4 10" />
+  <circle cx="320" cy="330" r="190" stroke="rgba(217,155,78,0.18)" stroke-width="1" />
+  <circle cx="320" cy="330" r="136" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+  <!-- Editorial Sculpted Silhouette (Filmmaker / Creative Director) -->
+  <path
+    d="M110 800 C118 628 188 534 265 504 L274 446 C248 422 232 374 234 322 C236 244 275 196 324 196 C376 196 414 246 414 322 C414 374 396 420 370 445 L380 504 C458 536 526 628 534 800 Z"
+    fill="url(#silhouetteGrad)"
+    stroke="url(#rimStroke)"
+    stroke-width="2"
+  />
+
+  <!-- Minimalist Cap / Rim Accent -->
+  <path
+    d="M236 286 C242 222 280 186 326 186 C372 186 408 220 412 278 C374 264 278 264 236 286 Z"
+    fill="#15151A"
+    stroke="rgba(217,155,78,0.55)"
+    stroke-width="1.5"
+  />
+
+  <!-- Subtle Camera Lens / Eye Catchlight Accent -->
+  <circle cx="320" cy="330" r="56" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+  <line x1="320" y1="255" x2="320" y2="275" stroke="rgba(217,155,78,0.55)" stroke-width="1.5" />
+  <line x1="320" y1="385" x2="320" y2="405" stroke="rgba(217,155,78,0.55)" stroke-width="1.5" />
+  <line x1="245" y1="330" x2="265" y2="330" stroke="rgba(217,155,78,0.55)" stroke-width="1.5" />
+  <line x1="375" y1="330" x2="395" y2="330" stroke="rgba(217,155,78,0.55)" stroke-width="1.5" />
+
+  <!-- Subtle Bottom Gradient Fade -->
+  <rect x="0" y="560" width="640" height="240" fill="url(#silhouetteGrad)" fill-opacity="0.35" />
+</svg>

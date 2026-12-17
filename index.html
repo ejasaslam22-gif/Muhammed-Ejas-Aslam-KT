@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EJAS — Muhammed Ejas Aslam KT | Video Editor &amp; Graphic Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Muhammed Ejas Aslam KT (EJAS) — Video Editor, Color Grader, and Graphic Designer based in Kerala, India. Crafting stories through motion &amp; design."
+  />
+
+  <!-- Google Fonts: Space Grotesk (Display), Plus Jakarta Sans (Body), JetBrains Mono (Timecodes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Cinema Film Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       HEADER / ARCHITECTURAL NAVBAR
+  ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#hero" class="brand-mark" aria-label="EJAS Home">
+        <span class="brand-title">EJAS</span>
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <span class="brand-location">KERALA, IN</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#software" class="nav-link">Software</a>
+        <a href="#works" class="nav-link">Works</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="availability-pill" title="Available for freelance collaborations">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">OPEN FOR PROJECTS</span>
+        </div>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-meta">
+        <span>MUHAMMED EJAS ASLAM KT</span>
+        <span>KERALA, INDIA</span>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#about" class="mobile-nav-link"><span>01</span> About Me</a>
+        <a href="#skills" class="mobile-nav-link"><span>02</span> Skills &amp; Expertise</a>
+        <a href="#software" class="mobile-nav-link"><span>03</span> Software Stack</a>
+        <a href="#works" class="mobile-nav-link"><span>04</span> Selected Works</a>
+        <a href="#contact" class="mobile-nav-link"><span>05</span> Get In Touch</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <span>VIDEO EDITOR &amp; GRAPHIC DESIGNER</span>
+        <span id="mobileTime">--:-- IST</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         1. HERO SECTION (Reference-Inspired Editorial Centerpiece)
+    ==================================================================== -->
+    <section class="hero-section" id="hero">
+      <!-- Concentric Camera Lens / Aperture Dial SVG -->
+      <div class="hero-dial-wrap" aria-hidden="true">
+        <svg class="lens-dial dial-slow" viewBox="0 0 800 800" fill="none">
+          <circle cx="400" cy="400" r="355" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3 10" />
+          <circle cx="400" cy="400" r="305" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+          <circle cx="400" cy="400" r="245" stroke="rgba(217,155,78,0.16)" stroke-width="1" stroke-dasharray="2 16" />
+        </svg>
+        <svg class="lens-dial dial-ticks" viewBox="0 0 800 800" fill="none">
+          <g stroke="rgba(255,255,255,0.14)" stroke-width="1">
+            <line x1="400" y1="26" x2="400" y2="44" />
+            <line x1="400" y1="756" x2="400" y2="774" />
+            <line x1="26" y1="400" x2="44" y2="400" />
+            <line x1="756" y1="400" x2="774" y2="400" />
+            <line x1="135" y1="135" x2="148" y2="148" />
+            <line x1="652" y1="652" x2="665" y2="665" />
+            <line x1="665" y1="135" x2="652" y2="148" />
+            <line x1="148" y1="652" x2="135" y2="665" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-container">
+        <!-- Top Micro Studio Bar -->
+        <div class="hero-micro-top reveal-item">
+          <span class="mono-tag">PORTFOLIO // VOL. 01</span>
+          <span class="mono-tag">24 FPS · CINEMATIC POST-PRODUCTION</span>
+        </div>
+
+        <!-- Giant Wordmark + Central Portrait Composition -->
+        <div class="hero-stage">
+          <h1 class="hero-giant-title" aria-label="EJAS">
+            <span class="hero-word-left">EJ</span>
+            <span class="hero-word-right">AS</span>
+          </h1>
+
+          <div class="hero-portrait-frame">
+            <div class="frame-corner tl" aria-hidden="true"></div>
+            <div class="frame-corner tr" aria-hidden="true"></div>
+            <div class="frame-corner bl" aria-hidden="true"></div>
+            <div class="frame-corner br" aria-hidden="true"></div>
+            <img
+              src="assets/images/hero-portrait.svg"
+              alt="Muhammed Ejas Aslam KT — Video Editor and Graphic Designer"
+              class="hero-portrait-img"
+            />
+            <div class="hero-portrait-vignette" aria-hidden="true"></div>
+            <div class="hero-portrait-badge">
+              <span class="rec-dot" aria-hidden="true"></span>
+              <span>MUHAMMED EJAS ASLAM KT</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Headline, Subtitle & Dual CTAs -->
+        <div class="hero-copy reveal-item">
+          <h2 class="hero-headline">Crafting Stories Through Motion &amp; Design.</h2>
+          <p class="hero-subtitle">Video Editor &nbsp;|&nbsp; Color Grading &nbsp;|&nbsp; Graphic Designer</p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <span class="btn-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M7 17L17 7M17 7H8M17 7V16" />
+                </svg>
+              </span>
+            </a>
+
+            <a href="#contact" class="btn btn-ghost">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Corner Metadata Strip (Reference Image Signature) -->
+        <div class="hero-bottom-bar">
+          <div class="hero-meta-group">
+            <span class="meta-label">SPECIALITY</span>
+            <span class="meta-value">VIDEO EDITING</span>
+          </div>
+          <div class="hero-scroll-hint">
+            <span class="scroll-line" aria-hidden="true"></span>
+            <span>SCROLL TO EXPLORE</span>
+          </div>
+          <div class="hero-meta-group align-right">
+            <span class="meta-label">BASED IN</span>
+            <span class="meta-value">KERALA, INDIA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. ABOUT ME SECTION (Editorial Manifesto + Dossier Strip)
+    ==================================================================== -->
+    <section class="about-section" id="about">
+      <!-- Subtle Side Dial Arcs (Inspired by Section 2 of Reference) -->
+      <div class="about-dial-left" aria-hidden="true"></div>
+      <div class="about-dial-right" aria-hidden="true"></div>
+
+      <div class="section-container">
+        <div class="section-eyebrow reveal-item">
+          <span class="mono-index">01 // ABOUT ME</span>
+          <span class="hairline"></span>
+          <span class="mono-tag">VISUAL STORYTELLER</span>
+        </div>
+
+        <div class="about-manifesto reveal-item">
+          <p class="about-lead">
+            I&rsquo;M <span class="text-highlight">MUHAMMED EJAS ASLAM KT</span>, A CREATIVE VIDEO EDITOR AND GRAPHIC
+            DESIGNER FROM KERALA, INDIA &mdash; PASSIONATE ABOUT TRANSFORMING ORDINARY FOOTAGE INTO ENGAGING,
+            CINEMATIC VISUAL EXPERIENCES.
+          </p>
+          <p class="about-body">
+            Every frame carries emotion when rhythm, pacing, and color work in harmony. While I am at the beginning
+            of my professional journey, I approach every timeline and canvas with intense curiosity, disciplined
+            craft, and an obsession for atmospheric storytelling &mdash; shaping raw clips into stories audiences feel.
+          </p>
+
+          <div class="about-cta-row">
+            <a href="#works" class="pill-cta">
+              <span>VIEW SELECTED CUTS</span>
+              <span class="pill-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Personal Profile Dossier Grid -->
+        <div class="dossier-grid reveal-item">
+          <div class="dossier-cell">
+            <span class="dossier-label">FULL NAME</span>
+            <span class="dossier-value">Muhammed Ejas Aslam KT</span>
+          </div>
+          <div class="dossier-cell">
+            <span class="dossier-label">CREATIVE SPECIALITY</span>
+            <span class="dossier-value accent-amber">Video Editing</span>
+          </div>
+          <div class="dossier-cell">
+            <span class="dossier-label">EXPERIENCE LEVEL</span>
+            <span class="dossier-value">Beginner &middot; Fresh Perspective</span>
+          </div>
+          <div class="dossier-cell">
+            <span class="dossier-label">LOCATION</span>
+            <span class="dossier-value">Kerala, India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. SKILLS & EXPERTISE (Interactive Dial Showcase + Process Marquee)
+    ==================================================================== -->
+    <section class="skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-header-center reveal-item">
+          <span class="mono-index">02 // SKILLS &amp; EXPERTISE</span>
+          <h2 class="section-title-upper">WHAT I BRING TO<br />EVERY FRAME &amp; STORY</h2>
+        </div>
+
+        <!-- Interactive 3-Column Circular Showcase (Direct Reference Inspiration) -->
+        <div class="skills-showcase reveal-item">
+          <!-- Left: Active Index & Craft Description -->
+          <div class="skills-info-col">
+            <div class="skill-counter" id="skillCounter">
+              <span class="counter-current">01</span>
+              <span class="counter-sep">/</span>
+              <span class="counter-total">05</span>
+            </div>
+            <span class="skill-badge" id="skillBadge">PRIMARY SPECIALITY</span>
+            <h3 class="skill-active-title" id="skillActiveTitle">Video Editing</h3>
+            <p class="skill-active-desc" id="skillActiveDesc">
+              Precision timeline assembly, rhythmic pacing, J/L-cuts, sound-driven transitions, and narrative flow that
+              keeps viewers locked in from the opening second.
+            </p>
+            <div class="skill-tags" id="skillTags">
+              <span>Narrative Pacing</span>
+              <span>Sound Sync</span>
+              <span>Reels &amp; Short Film</span>
+            </div>
+          </div>
+
+          <!-- Center: Circular Aperture Dial Visualizer -->
+          <div class="skills-dial-col">
+            <div class="skills-orbital-ring">
+              <svg class="orbital-svg" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+                <circle cx="180" cy="180" r="172" stroke="rgba(255,255,255,0.12)" stroke-width="1" stroke-dasharray="2 8" />
+                <circle cx="180" cy="180" r="144" stroke="rgba(217,155,78,0.28)" stroke-width="1" />
+              </svg>
+              <div class="dial-core-visual" id="dialCoreVisual">
+                <!-- Dynamically rendered sleek SVG visual per skill -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Skill Selector List -->
+          <div class="skills-list-col" role="tablist" aria-label="Skills List">
+            <button class="skill-list-item is-active" type="button" data-skill-index="0" role="tab" aria-selected="true">
+              <span class="skill-item-num">01</span>
+              <span class="skill-item-name">VIDEO EDITING</span>
+              <span class="skill-item-arrow" aria-hidden="true">&nearr;</span>
+            </button>
+            <button class="skill-list-item" type="button" data-skill-index="1" role="tab" aria-selected="false">
+              <span class="skill-item-num">02</span>
+              <span class="skill-item-name">CINEMATIC COLOR GRADING</span>
+              <span class="skill-item-arrow" aria-hidden="true">&nearr;</span>
+            </button>
+            <button class="skill-list-item" type="button" data-skill-index="2" role="tab" aria-selected="false">
+              <span class="skill-item-num">03</span>
+              <span class="skill-item-name">GRAPHIC DESIGN</span>
+              <span class="skill-item-arrow" aria-hidden="true">&nearr;</span>
+            </button>
+            <button class="skill-list-item" type="button" data-skill-index="3" role="tab" aria-selected="false">
+              <span class="skill-item-num">04</span>
+              <span class="skill-item-name">VISUAL STORYTELLING</span>
+              <span class="skill-item-arrow" aria-hidden="true">&nearr;</span>
+            </button>
+            <button class="skill-list-item" type="button" data-skill-index="4" role="tab" aria-selected="false">
+              <span class="skill-item-num">05</span>
+              <span class="skill-item-name">MOTION GRAPHICS</span>
+              <span class="skill-item-arrow" aria-hidden="true">&nearr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic Marquee + Floating Process Cards (Reference /MY PROCESS/ Band) -->
+      <div class="process-marquee-band">
+        <div class="marquee-backdrop" aria-hidden="true">
+          <div class="marquee-track">
+            <span>/ CRAFT &amp; MOTION / VIDEO EDITING / COLOR GRADING / GRAPHIC DESIGN&nbsp;</span>
+            <span>/ CRAFT &amp; MOTION / VIDEO EDITING / COLOR GRADING / GRAPHIC DESIGN&nbsp;</span>
+          </div>
+        </div>
+
+        <div class="section-container process-cards-layer">
+          <article class="process-card card-offset-1 reveal-item">
+            <div class="process-card-top">
+              <span class="process-title">01 // RHYTHM &amp; CUT</span>
+              <span class="process-slash">//</span>
+            </div>
+            <p>
+              Structuring raw footage around emotion and beat—eliminating dead weight so every transition feels
+              intentional and effortless.
+            </p>
+          </article>
+
+          <article class="process-card card-offset-2 reveal-item">
+            <div class="process-card-top">
+              <span class="process-title">02 // TONE &amp; COLOR</span>
+              <span class="process-slash">///</span>
+            </div>
+            <p>
+              Sculpting depth, contrast, and atmospheric palettes that turn flat digital captures into cohesive cinema
+              with a signature mood.
+            </p>
+          </article>
+
+          <article class="process-card card-offset-3 reveal-item">
+            <div class="process-card-top">
+              <span class="process-title">03 // DESIGN &amp; MOTION</span>
+              <span class="process-slash">////</span>
+            </div>
+            <p>
+              Uniting bold typography, poster design, and clean After Effects motion graphics into a polished, modern
+              visual identity.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. SOFTWARE SECTION (Adobe Premiere Pro & Adobe After Effects)
+    ==================================================================== -->
+    <section class="software-section" id="software">
+      <div class="section-container">
+        <div class="section-split-header reveal-item">
+          <div>
+            <span class="mono-index">03 // CREATIVE SUITE</span>
+            <h2 class="section-title-upper">TOOLS OF THE CRAFT</h2>
+          </div>
+          <p class="section-side-note">
+            Industry-standard post-production software powering my daily editing, color grading, and motion design
+            workflow.
+          </p>
+        </div>
+
+        <div class="software-grid">
+          <!-- Adobe Premiere Pro -->
+          <article class="software-card reveal-item">
+            <div class="software-card-glow glow-pr" aria-hidden="true"></div>
+            <div class="software-card-head">
+              <!-- Official-Style Adobe Premiere Pro Badge SVG -->
+              <div class="adobe-logo-box logo-pr" aria-label="Adobe Premiere Pro Logo">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="64" height="64" rx="12" fill="#00005B" />
+                  <rect x="1" y="1" width="62" height="62" rx="11" stroke="#9999FF" stroke-opacity="0.35" stroke-width="2" />
+                  <text
+                    x="32"
+                    y="41"
+                    text-anchor="middle"
+                    fill="#9999FF"
+                    font-family="'Space Grotesk', Arial, sans-serif"
+                    font-weight="700"
+                    font-size="27"
+                    letter-spacing="-1"
+                  >
+                    Pr
+                  </text>
+                </svg>
+              </div>
+              <div class="software-meta">
+                <span class="software-tag">PRIMARY NLE &amp; GRADING</span>
+                <h3 class="software-name">Adobe Premiere Pro</h3>
+              </div>
+            </div>
+
+            <p class="software-desc">
+              My core environment for narrative video editing, rhythmic sequence assembly, audio mixing, and Lumetri
+              cinematic color grading.
+            </p>
+
+            <ul class="software-capabilities">
+              <li>Timeline Pacing &amp; Multi-Track Assembly</li>
+              <li>Lumetri Color Wheels, Curves &amp; LUT Balancing</li>
+              <li>Speed Ramping, J/L Cuts &amp; Sound Design Sync</li>
+            </ul>
+          </article>
+
+          <!-- Adobe After Effects -->
+          <article class="software-card reveal-item">
+            <div class="software-card-glow glow-ae" aria-hidden="true"></div>
+            <div class="software-card-head">
+              <!-- Official-Style Adobe After Effects Badge SVG -->
+              <div class="adobe-logo-box logo-ae" aria-label="Adobe After Effects Logo">
+                <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="64" height="64" rx="12" fill="#00005B" />
+                  <rect x="1" y="1" width="62" height="62" rx="11" stroke="#9999FF" stroke-opacity="0.35" stroke-width="2" />
+                  <text
+                    x="32"
+                    y="41"
+                    text-anchor="middle"
+                    fill="#9999FF"
+                    font-family="'Space Grotesk', Arial, sans-serif"
+                    font-weight="700"
+                    font-size="27"
+                    letter-spacing="-1"
+                  >
+                    Ae
+                  </text>
+                </svg>
+              </div>
+              <div class="software-meta">
+                <span class="software-tag">MOTION &amp; COMPOSITING</span>
+                <h3 class="software-name">Adobe After Effects</h3>
+              </div>
+            </div>
+
+            <p class="software-desc">
+              Where static graphic designs come alive—crafting custom keyframe animations, kinetic typography, and
+              seamless visual transitions.
+            </p>
+
+            <ul class="software-capabilities">
+              <li>Kinetic Typography &amp; Title Sequences</li>
+              <li>Graph-Editor Easing &amp; Motion Design</li>
+              <li>Masking, Tracking &amp; Visual Polish</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. MY WORKS / PORTFOLIO (Asymmetric Editorial Gallery)
+    ==================================================================== -->
+    <section class="works-section" id="works">
+      <div class="section-container">
+        <div class="works-header reveal-item">
+          <div class="works-title-wrap">
+            <span class="mono-index">04 // SELECTED PORTFOLIO</span>
+            <h2 class="section-title-upper">SHOWCASING CREATIVITY<br />THROUGH EVERY PROJECT</h2>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="All" role="tab" aria-selected="true">
+              All
+            </button>
+            <button class="filter-btn" type="button" data-filter="Video Editing" role="tab" aria-selected="false">
+              Video Editing
+            </button>
+            <button class="filter-btn" type="button" data-filter="Color Grading" role="tab" aria-selected="false">
+              Color Grading
+            </button>
+            <button class="filter-btn" type="button" data-filter="Graphic Design" role="tab" aria-selected="false">
+              Graphic Design
+            </button>
+            <button class="filter-btn" type="button" data-filter="Motion Graphics" role="tab" aria-selected="false">
+              Motion Graphics
+            </button>
+          </div>
+        </div>
+
+        <!-- Asymmetric Editorial Grid (Populated dynamically from data/projects.js) -->
+        <div class="works-grid" id="worksGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. CONTACT SECTION
+    ==================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="section-container">
+        <div class="contact-header reveal-item">
+          <span class="mono-index">05 // LET&rsquo;S COLLABORATE</span>
+          <h2 class="contact-headline">Have a Project in Mind?</h2>
+          <p class="contact-subtitle">Let&rsquo;s create something extraordinary together.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Channels (Email, Instagram, Behance Placeholders) -->
+          <div class="contact-channels reveal-item">
+            <div class="channel-card">
+              <div class="channel-meta">
+                <span class="channel-label">EMAIL</span>
+                <span class="channel-value" id="displayEmail">ejas.aslam@example.com</span>
+              </div>
+              <div class="channel-actions">
+                <button class="channel-btn" type="button" id="copyEmailBtn" title="Copy Email Address">
+                  Copy
+                </button>
+                <a class="channel-btn channel-btn-arrow" id="mailtoLink" href="mailto:ejas.aslam@example.com" aria-label="Send Email">
+                  &nearr;
+                </a>
+              </div>
+            </div>
+
+            <a
+              class="channel-card channel-link"
+              id="instagramCard"
+              href="https://instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="channel-meta">
+                <span class="channel-label">INSTAGRAM</span>
+                <span class="channel-value" id="displayInstagram">@ejas.aslam</span>
+              </div>
+              <span class="channel-btn channel-btn-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <a
+              class="channel-card channel-link"
+              id="behanceCard"
+              href="https://www.behance.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="channel-meta">
+                <span class="channel-label">BEHANCE</span>
+                <span class="channel-value" id="displayBehance">behance.net/ejasaslam</span>
+              </div>
+              <span class="channel-btn channel-btn-arrow" aria-hidden="true">&nearr;</span>
+            </a>
+
+            <div class="contact-location-note">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Based in Kerala, India &mdash; Available for remote &amp; creative collaborations worldwide.</span>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Project Brief Form -->
+          <form class="contact-form reveal-item" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="clientName">YOUR NAME</label>
+                <input type="text" id="clientName" name="name" placeholder="e.g. Arjun Menon" required />
+              </div>
+              <div class="form-field">
+                <label for="clientEmail">EMAIL ADDRESS</label>
+                <input type="email" id="clientEmail" name="email" placeholder="you@studio.com" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="projectType">PROJECT CATEGORY</label>
+              <select id="projectType" name="category">
+                <option value="Video Editing">Video Editing</option>
+                <option value="Color Grading">Cinematic Color Grading</option>
+                <option value="Graphic Design">Graphic Design</option>
+                <option value="Motion Graphics">Motion Graphics</option>
+                <option value="Full Post-Production">Full Post-Production Package</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="projectMessage">PROJECT DETAILS</label>
+              <textarea
+                id="projectMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about your footage, mood, timeline, or design vision..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                <span>Send Inquiry</span>
+                <span class="btn-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </button>
+              <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       EDITORIAL FOOTER + COLOSSAL WORDMARK (Reference Signature)
+  ====================================================================== -->
+  <footer class="site-footer">
+    <div class="section-container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <span class="footer-col-title">NAVIGATION</span>
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#software">Software</a>
+          <a href="#works">Works</a>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col-title">EXPERTISE</span>
+          <span>Video Editing</span>
+          <span>Cinematic Color Grading</span>
+          <span>Graphic Design</span>
+          <span>Visual Storytelling</span>
+          <span>Motion Graphics</span>
+        </div>
+
+        <div class="footer-col">
+          <span class="footer-col-title">SOFTWARE</span>
+          <span>Adobe Premiere Pro</span>
+          <span>Adobe After Effects</span>
+        </div>
+
+        <div class="footer-col footer-col-right">
+          <span class="footer-col-title">LOCAL STUDIO TIME</span>
+          <span class="footer-clock" id="footerClock">--:-- IST</span>
+          <span class="footer-loc">Kerala, India</span>
+          <a href="#hero" class="back-top-btn">BACK TO TOP &uarr;</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <div class="footer-wordmark">EJAS/KT</div>
+      </div>
+
+      <div class="footer-legal">
+        <span>&copy; <span id="footerYear">2026</span> MUHAMMED EJAS ASLAM KT. ALL RIGHTS RESERVED.</span>
+        <span>CRAFTED WITH MOTION &amp; DESIGN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       PROJECT LIGHTBOX / CINEMA PREVIEW MODAL
+  ====================================================================== -->
+  <div class="cinema-modal" id="cinemaModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-topbar">
+        <div class="modal-meta-left">
+          <span class="modal-category" id="modalCategory">VIDEO EDITING</span>
+          <span class="modal-year" id="modalYear">2026</span>
+        </div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close project preview">
+          <span>CLOSE</span>
+          <span class="close-x" aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-media-stage" id="modalMediaStage">
+        <!-- Populated dynamically with video, YouTube/Vimeo embed, or high-res image -->
+      </div>
+
+      <div class="modal-info">
+        <div class="modal-info-main">
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+          <p class="modal-desc" id="modalDesc"></p>
+        </div>
+        <div class="modal-info-side">
+          <div class="modal-spec">
+            <span class="spec-label">TOOLS USED</span>
+            <div class="modal-tools" id="modalTools"></div>
+          </div>
+          <div class="modal-nav-btns">
+            <button class="modal-nav-btn" id="modalPrev" type="button">&larr; Prev</button>
+            <button class="modal-nav-btn" id="modalNext" type="button">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
